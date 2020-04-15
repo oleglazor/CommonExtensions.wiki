@@ -1,26 +1,26 @@
 **1. Extended Enum items:** Enums are handy, but enum item names limitations are not so.
 So extension to have additional name for item would be useful. For example:
-`Public Enum HmrcXmlType
-    <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
-    EarlierYearUpdate
 
-    <ExtendedEnumItem("HMRC-PAYE-RTI-EPS", "Employer Payment Summary.")>
-    EmployerPaymentSummary
+`Public Enum HmrcXmlType`
+    `<ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>`
+    `EarlierYearUpdate`
 
-    <ExtendedEnumItem("HMRC-PAYE-RTI-FPS", "Full Payment Submission.")>
-    FullPaymentSubmission
+    `<ExtendedEnumItem("HMRC-PAYE-RTI-EPS", "Employer Payment Summary.")>`
+    `EmployerPaymentSummary`
 
-    <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
-    NinoVerificationRequest
-End Enum
-`
+    `<ExtendedEnumItem("HMRC-PAYE-RTI-FPS", "Full Payment Submission.")>`
+    `FullPaymentSubmission`
+
+    `<ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>`
+    `NinoVerificationRequest`
+`End Enum`
+
 
 So, after applying attribute, Value and Description for enum item can be requested by:
 
-`HmrcXmlType.EarlierYearUpdate.Value()
+`HmrcXmlType.EarlierYearUpdate.Value()`
+`HmrcXmlType.EarlierYearUpdate.Description()`
 
-HmrcXmlType.EarlierYearUpdate.Description()
-`
 
 **2. checks:** There a really good practice to validate the class or interface
 public method parameters before processing them, and stop execution if something look wrong. But with
