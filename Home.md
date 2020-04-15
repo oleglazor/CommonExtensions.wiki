@@ -3,6 +3,7 @@ So extension to have additional name for item would be useful. For example:
 
 `
     Public Enum HmrcXmlType
+    
         <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
         EarlierYearUpdate
 
