@@ -12,12 +12,12 @@ So extension to have additional name for item would be useful. For example:
 
     <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
     NinoVerificationRequest
-End Enum
-`
+End Enum`
 
 So, after applying attribute, Value and Description for enum item can be requested by:
 
 `HmrcXmlType.EarlierYearUpdate.Value()
+
 HmrcXmlType.EarlierYearUpdate.Description()`
 
 **2. checks:** There a really good practice to validate the class or interface
