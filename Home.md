@@ -1,19 +1,19 @@
 **1. Extended Enum items:** Enums are handy, but enum item names limitations are not so.
 So extension to have additional name for item would be useful. For example:
 
-`Public Enum HmrcXmlType`
-    `<ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>`
-    `EarlierYearUpdate`
+`Public Enum HmrcXmlType
+    <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
+    EarlierYearUpdate
 
-    `<ExtendedEnumItem("HMRC-PAYE-RTI-EPS", "Employer Payment Summary.")>`
-    `EmployerPaymentSummary`
+    <ExtendedEnumItem("HMRC-PAYE-RTI-EPS", "Employer Payment Summary.")>
+    EmployerPaymentSummary
 
-    `<ExtendedEnumItem("HMRC-PAYE-RTI-FPS", "Full Payment Submission.")>`
-    `FullPaymentSubmission`
+    <ExtendedEnumItem("HMRC-PAYE-RTI-FPS", "Full Payment Submission.")>
+    FullPaymentSubmission
 
-    `<ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>`
-    `NinoVerificationRequest`
-`End Enum`
+    <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
+    NinoVerificationRequest
+End Enum`
 
 
 So, after applying attribute, Value and Description for enum item can be requested by:
