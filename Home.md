@@ -3,18 +3,17 @@ So extension to have additional name for item would be useful. For example:
 
 `
     Public Enum HmrcXmlType
+        <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
+        EarlierYearUpdate
 
-    <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
-    EarlierYearUpdate
+        <ExtendedEnumItem("HMRC-PAYE-RTI-EPS", "Employer Payment Summary.")>
+        EmployerPaymentSummary
 
-    <ExtendedEnumItem("HMRC-PAYE-RTI-EPS", "Employer Payment Summary.")>
-    EmployerPaymentSummary
+        <ExtendedEnumItem("HMRC-PAYE-RTI-FPS", "Full Payment Submission.")>
+        FullPaymentSubmission
 
-    <ExtendedEnumItem("HMRC-PAYE-RTI-FPS", "Full Payment Submission.")>
-    FullPaymentSubmission
-
-    <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
-    NinoVerificationRequest
+        <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
+        NinoVerificationRequest
     End Enum
 `
 
