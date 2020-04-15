@@ -1,7 +1,7 @@
 **1. Extended Enum items:** Enums are handy, but enum item names limitations are not so.
 So extension to have additional name for item would be useful. For example:
 
-`
+<div style="background:#ccc; overflow:scroll-xy">
     Public Enum HmrcXmlType
     
         <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
