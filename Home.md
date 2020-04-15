@@ -2,8 +2,7 @@
 So extension to have additional name for item would be useful. For example:
 
 `
-
-  Public Enum HmrcXmlType
+    Public Enum HmrcXmlType
 
     <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
     EarlierYearUpdate
@@ -16,8 +15,7 @@ So extension to have additional name for item would be useful. For example:
 
     <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
     NinoVerificationRequest
-  End Enum
-
+    End Enum
 `
 
 
