@@ -1,7 +1,8 @@
 **1. Extended Enum items:** Enums are handy, but enum item names limitations are not so.
 So extension to have additional name for item would be useful. For example:
 
-<div style="background:#ccc; overflow:scroll-xy">
+<div style="background:#ccc; overflow: scroll;">
+
     Public Enum HmrcXmlType
     
         <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
@@ -16,7 +17,7 @@ So extension to have additional name for item would be useful. For example:
         <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
         NinoVerificationRequest
     End Enum
-`
+</div>
 
 
 So, after applying attribute, Value and Description for enum item can be requested by:
