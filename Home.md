@@ -16,16 +16,16 @@ So extension to have additional name for item would be useful. For example:
 
         <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
         NinoVerificationRequest
+
     End Enum
 </div>
 
 
 So, after applying attribute, Value and Description for enum item can be requested by:
+
 <div style="background:#ccc; overflow: scroll;">
-
-HmrcXmlType.EarlierYearUpdate.Value()
+HmrcXmlType.EarlierYearUpdate.Value()<br/>
 HmrcXmlType.EarlierYearUpdate.Description()
-
 </div>
 
 **2. checks:** There a really good practice to validate the class or interface
