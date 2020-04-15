@@ -1,7 +1,8 @@
 **1. Extended Enum items:** Enums are handy, but enum item names limitations are not so.
 So extension to have additional name for item would be useful. For example:
 
-`Public Enum HmrcXmlType
+`
+Public Enum HmrcXmlType
     <ExtendedEnumItem("HMRC-PAYE-RTI-EYU", "Earlier Year Update.")>
     EarlierYearUpdate
 
@@ -13,13 +14,16 @@ So extension to have additional name for item would be useful. For example:
 
     <ExtendedEnumItem("HMRC-PAYE-RTI-NVR", "Nino Verification Request.")>
     NinoVerificationRequest
-End Enum`
+End Enum
+`
 
 
 So, after applying attribute, Value and Description for enum item can be requested by:
 
-`HmrcXmlType.EarlierYearUpdate.Value()`
-`HmrcXmlType.EarlierYearUpdate.Description()`
+`
+HmrcXmlType.EarlierYearUpdate.Value()
+HmrcXmlType.EarlierYearUpdate.Description()
+`
 
 
 **2. checks:** There a really good practice to validate the class or interface
