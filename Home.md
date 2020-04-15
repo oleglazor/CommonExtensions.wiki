@@ -21,12 +21,12 @@ So extension to have additional name for item would be useful. For example:
 
 
 So, after applying attribute, Value and Description for enum item can be requested by:
+<div style="background:#ccc; overflow: scroll;">
 
-`
 HmrcXmlType.EarlierYearUpdate.Value()
 HmrcXmlType.EarlierYearUpdate.Description()
-`
 
+</div>
 
 **2. checks:** There a really good practice to validate the class or interface
 public method parameters before processing them, and stop execution if something look wrong. But with
