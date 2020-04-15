@@ -14,7 +14,9 @@ So extension to have additional name for item would be useful. For example:
     NinoVerificationRequest
 End Enum
 `
+
 So, after applying attribute, Value and Description for enum item can be requested by:
+
 `HmrcXmlType.EarlierYearUpdate.Value()
 HmrcXmlType.EarlierYearUpdate.Description()`
 
